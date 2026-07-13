@@ -1,0 +1,28 @@
+{
+  "name": "davi-carvalho-dos-santos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DaviCDS301/Davi-Carvalho-Dos-Santos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DaviCDS301/Davi-Carvalho-Dos-Santos/issues"
+  },
+  "homepage": "https://github.com/DaviCDS301/Davi-Carvalho-Dos-Santos#readme",
+  "dependencies": {
+    "pg": "^8.22.0",
+    "prompt-sync": "^4.2.0"
+  }
+}
